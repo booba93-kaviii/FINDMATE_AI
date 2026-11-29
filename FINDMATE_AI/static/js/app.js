@@ -1,0 +1,1 @@
+const menu=document.getElementById('menuBtn');if(menu)menu.addEventListener('click',()=>document.getElementById('sidebar').classList.toggle('open'));document.querySelectorAll('input[type=file]').forEach(x=>x.addEventListener('change',()=>{if(x.files[0]&&x.files[0].size>5*1024*1024){alert('File must be 5 MB or smaller');x.value=''}}));
