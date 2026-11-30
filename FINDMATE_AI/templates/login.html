@@ -1,1 +1,44 @@
-{% extends "base.html" %}{% block title %}Sign in{% endblock %}{% block auth_content %}<div class="auth"><section class="auth-art"><div class="auth-logo">✦ findmate<span>.ai</span></div><div class="art-copy"><small>THE CAMPUS RECOVERY NETWORK</small><h1>Lost something?<br><i>Let's find it.</i></h1><p>A smarter, more connected way to reunite students with the things that matter.</p><div class="steps"><span><b>01</b> Report</span><span><b>02</b> Match</span><span><b>03</b> Recover</span></div></div><div class="art-foot">Intelligent campus recovery · Powered by FINDMATE AI</div></section><section class="auth-side"><div class="auth-box"><small class="eyebrow">WELCOME BACK</small><h2>Sign in to your space</h2><p>Your campus community is just a step away.</p><form method="post"><label>Email address</label><input name="email" type="email" placeholder="you@college.edu" required><label>Password</label><input name="password" type="password" placeholder="Enter your password" required><button class="primary wide">Sign in <i class="bi bi-arrow-right"></i></button></form><div class="switch">New to FINDMATE? <a href="{{ url_for('register') }}">Create student account</a></div><div class="secure">♧ Secure access for your campus community</div><div class="admin-hint"><b>Initial admin access</b><br><code>admin@findmate.local</code> · <code>Admin@12345</code><br><small>Change the password after first login.</small></div></div></section></div>{% endblock %}
+{% extends "base.html" %}
+{% block title %}Sign in{% endblock %}
+{% block auth_content %}
+<div class="auth">
+    <section class="auth-art">
+        <div class="auth-logo">✦ findmate<span>.ai</span></div>
+        <div class="art-copy">
+            <small>THE CAMPUS RECOVERY NETWORK</small>
+            <h1>Lost something?<br><i>Let's find it.</i></h1>
+            <p>A smarter, more connected way to reunite students with the things that matter.</p>
+            <div class="steps">
+                <span><b>01</b> Report</span>
+                <span><b>02</b> Match</span>
+                <span><b>03</b> Recover</span>
+            </div>
+        </div>
+        <div class="art-foot">Intelligent campus recovery · Powered by FINDMATE AI</div>
+    </section>
+
+    <section class="auth-side">
+        <div class="auth-box">
+            <small class="eyebrow">WELCOME BACK</small>
+            <h2>Sign in to your space</h2>
+            <p>Your campus community is just a step away.</p>
+
+            <form method="post">
+                <label>Email address</label>
+                <input name="email" type="email" placeholder="you@college.edu" required>
+
+                <label>Password</label>
+                <input name="password" type="password" placeholder="Enter your password" required>
+
+                <button class="primary wide">Sign in <i class="bi bi-arrow-right"></i></button>
+            </form>
+
+            <div class="switch">
+                New to FINDMATE? <a href="{{ url_for('register') }}">Create student account</a>
+            </div>
+
+            <div class="secure">♧ Secure access for your campus community</div>
+        </div>
+    </section>
+</div>
+{% endblock %}
